@@ -1,1 +1,1 @@
-[Home](Starry-Wind/Honkai-Star-Rail/wiki/Home)
+[Home](/Starry-Wind/Honkai-Star-Rail/wiki/Home)
