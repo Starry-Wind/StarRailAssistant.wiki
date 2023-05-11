@@ -1,1 +1,1 @@
-[Home](https://github.com/Starry-Wind/Honkai-Star-Rail/wiki)
+[Home](Starry-Wind/Honkai-Star-Rail/wiki/Home)
